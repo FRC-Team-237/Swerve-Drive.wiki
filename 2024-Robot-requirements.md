@@ -12,7 +12,7 @@ This document captures the robot requirements for 2024. These requirements were 
 1. Be able to score Notes in the Trap. 🪤 
 
 ## Mechanical Requirements for 2024. 
-- [ ] Develop a swerve drive. 
+- [x] Develop a swerve drive. 
 - [ ] Develop a Mechanism to Shoot Notes 
   - [ ] Develop a mechanism to load from the Loading station. 
   - [ ] Develop a floor pick up mechanism. 
