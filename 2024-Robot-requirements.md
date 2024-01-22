@@ -23,4 +23,4 @@ This document captures the robot requirements for 2024. These requirements were 
 - [ ] Use April tags to help robot align to field elements
 - [ ] Write a reliable reusable swerve drive 
 - [ ] Program a Shooter [#6](../issues/6) 
-- [ ] Program a hanger [#7](../issue/7)
+- [ ] Program a hanger [#7](../issues/7)
