@@ -7,9 +7,9 @@
 - intake 
 
 ## Button board
-- manual intake and out take
-- manual up down on intake 
-- hanger extend and retract 
+- manual intake and out take (2x Buttons) 
+- manual up down on intake (2x Buttons) 
+- hanger extend and retract (2x Buttons) 
 - spin up shooter 
 - feed shooter 
 - source shoot 
