@@ -9,18 +9,18 @@ This document captures the robot requirements for 2024. These requirements were 
 
 # 2. Mechanical Requirements for 2024. 
 - [x] Develop a swerve drive. 
-- [ ] Develop a Mechanism to Shoot Notes 
-  - [ ] Develop a mechanism to load from the Loading station. 
-  - [ ] Develop a floor pick up mechanism. 
-  - [ ] Be able to score in Amp. 
-- [ ] Hanger 
+- [x] Develop a Mechanism to Shoot Notes 
+  - [x] Develop a mechanism to load from the Loading station. 
+  - [x] Develop a floor pick up mechanism. 
+  - [x] Be able to score in Amp. 
+- [x] Hanger 
   - [ ] Trap scoring 
 
 ## Swerve Drive 
   We have decided to use a Swerve Drive for this years game. During the off season we spent time developing a re-usable Swerve base to compliment our already very successful tank drive. This gives us the opportunity to move quickly into a new game already having a solid and proven drive base. Swerve was chosen over tank drive this year because of the maneuverability requirements for this years game.  
 
 ## Note Shooter 
-TODO - Fill in
+We have designed a Note shooting mechanism which consists of ...
 ## Hanger
 TODO - fill in 
 
