@@ -20,7 +20,7 @@ This document captures the robot requirements for 2024. These requirements were 
   We have decided to use a Swerve Drive for this years game. During the off season we spent time developing a re-usable Swerve base to compliment our already very successful tank drive. This gives us the opportunity to move quickly into a new game already having a solid and proven drive base. Swerve was chosen over tank drive this year because of the maneuverability requirements for this years game.  
 
 ## Note Shooter 
-We have designed a Note shooting mechanism which consists of ...
+We have designed a Note shooting mechanism. This Mechanism is 
 ## Hanger
 TODO - fill in 
 
