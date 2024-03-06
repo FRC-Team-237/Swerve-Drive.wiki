@@ -12,7 +12,7 @@
 - [ ] Put on correct color Bumpers 
 - [ ] Set auto for match 
 - [ ] Place Note in Robot
-- [ ] 
+
 ## Post-match 
 - [ ] check wheels are all driving correctly 
 - [ ] visual inspect for damage or loose wiring. 
